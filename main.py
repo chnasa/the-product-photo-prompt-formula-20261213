@@ -14,13 +14,14 @@ deterministically, every run.
 import os
 
 ENTRY = (
-    "FORMULA (swap only brackets): Studio e-commerce photo of "
+    "FORMULA, the 30/85 studio lock (swap only brackets): one product, "
+    "one shadow, zero distractions. Studio e-commerce photo of "
     "[PRODUCT: color + material], centered, three-quarter view from 30 "
     "degrees above, 85mm lens at f/8, label and edges tack-sharp, "
-    "proportions undistorted. Lighting: big softbox key 45 degrees left, "
+    "proportions undistorted. Lighting: softbox key 45 degrees left, "
     "white bounce-card fill right, slim rim light behind, one soft shadow "
     "beneath. Background: seamless [warm white] sweep, no horizon line; "
-    "no props, hands, text, or logos. Style: clean premium catalogue, "
+    "no props, hands, text, or logos. Style: premium catalogue, "
     "true-to-life color, soft contrast, square crop, product fills 70% "
     "of frame.\n"
     "EXAMPLE: matte sage-green ceramic mug, handle right, on a warm-white "
